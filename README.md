@@ -18,7 +18,7 @@
 
 ```powershell
 cd D:\QR-ATT
-npx create-expo-app@latest . --template default
+npx create-expo-app@latest qr-att
 
 # When prompted, select "SDK 54"
 # Wait for npm install (~2 min)
